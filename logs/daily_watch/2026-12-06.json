@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "CNN Politics on Facebook: \"Trump tries to move AI focus away from Nvidia scandal\"",
+      "summary": "- Jan Rossmann: THERE’S A REASON why that picture you saw of Trump with the groundbreaking shovel looked familiar. Back in December 2022, Joe Biden already stood on that exact campus, celebrating the chip factories that were going to arise out of the desert because Biden had negotiated the “CHIPS and Science Act” in 2022 to bring advanced chipmaking back to America. It was Biden’s administration t",
+      "source": "www.facebook.com",
+      "date": "Sat, 05 De",
+      "url": "https://www.facebook.com/cnnpolitics/posts/president-donald-trump-looked-to-refocus-the-ai-conversation-away-from-the-nvidi/1512908624028950",
+      "tier": "YELLOW",
+      "ruleId": "YT-05",
+      "matched": {
+        "YT-05": {
+          "any": [
+            "CHIPS"
+          ]
+        }
+      },
+      "alerted": false
+    }
+  ],
+  "redCount": 0,
+  "yellowCount": 1
+}
