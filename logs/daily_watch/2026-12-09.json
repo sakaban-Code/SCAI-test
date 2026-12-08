@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-09",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "AI＆虛擬貨幣大難臨頭：這「兩家」公司成最大受益者！現在買入？",
+      "summary": "# AI＆虛擬貨幣大難臨頭：這「兩家」公司成最大受益者！現在買入？\n## Transcript\n各位觀眾歡迎回來！ 這個禮拜最大的新聞不在美股 而是在虛擬貨幣的暴跌 比特幣已經跌破了5萬美元的大關 相關的個股比如說Coinbase 更是從高點跌了80%左右下來了 簡直是慘不忍睹 為什麼呢？ 因為美國正式向各大公司發出警告 現在的AI呢 已經聰明到可以解非常困難的數學題 那大家知道虛擬貨幣 包括你挖礦的邏輯啊 其實就是解非常困難的數學題 一模一樣！ 喔所以現在大家的第一個concern 就是虛擬貨幣 持有這個資產的人還安全嗎？ 如果AI這麼聰明 可以解開所有數學題的話 欸！那我不是隨時隨地 資產都會被幹走嗎？ 所以就直接動搖了這個資產 持有者的信心啦 那除此之外AI變得太聰明是誰的錯？ 是這些AI公司的錯嘛xdd 所以單日費半指數呢 就暴跌了七個百分點 相關的個股 比如說臺積電、Nvidia",
+      "source": "www.youtube.com",
+      "date": "Sun, 06 De",
+      "url": "https://www.youtube.com/watch?v=2ObiEHiaR8g",
+      "tier": "RED",
+      "ruleId": "RT-05",
+      "matched": {
+        "RT-05": {
+          "any": [
+            "Nvidia"
+          ],
+          "anyB": [
+            "暴跌"
+          ]
+        }
+      },
+      "alerted": true
+    }
+  ],
+  "redCount": 1,
+  "yellowCount": 0
+}
