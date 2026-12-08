@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "京元電子做什麼的？一文看懂半導體測試龍頭3 大業務與未來展望",
+      "summary": "... 京元電子與欣銓則只有測試。營收規模無法等同比較，分項金額請以各公司財報為準。 免費PDF · 台股產業鏈地圖. 看懂京元電子的業務與競爭，想掌握整條台股半導體測試產業鏈",
+      "source": "www.pressplay.cc",
+      "date": "Sat, 05 De",
+      "url": "https://www.pressplay.cc/project/2667A183130728C4AE30928EF3CFF4DD/articles/5EF15EDFE365DA129D0972B603739D4E",
+      "tier": "YELLOW",
+      "ruleId": "YT-03",
+      "matched": {
+        "YT-03": {
+          "any": [
+            "財報"
+          ],
+          "anyB": [
+            "京元電"
+          ]
+        }
+      },
+      "alerted": false
+    }
+  ],
+  "redCount": 0,
+  "yellowCount": 1
+}
