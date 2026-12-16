@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "徐睿承| 記者文章列表",
+      "summary": "美國眾議院議員指控，輝達收購邁倫科技（Mellanox）時，曾與中共達成秘密協議，承諾不將關鍵技術移回美國；加上黃仁勳與法務長證詞出現多處矛盾，引發美方對晶片出口管制及",
+      "source": "www.cna.com.tw",
+      "date": "Fri, 11 De",
+      "url": "https://www.cna.com.tw/author/0029",
+      "tier": "YELLOW",
+      "ruleId": "YT-01",
+      "matched": {
+        "YT-01": {
+          "any": [
+            "出口管制"
+          ]
+        }
+      },
+      "alerted": false
+    }
+  ],
+  "redCount": 0,
+  "yellowCount": 1
+}
