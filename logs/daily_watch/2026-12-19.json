@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-19",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "新加坡晶片管制殃及大型銀行市值已跌掉440億美元| 國際焦點",
+      "summary": "自從美國11月中旬收緊晶片出口管制以來，新加坡大型銀行市值合計已跌掉440億美元，反映這些銀行對東南亞資料中心開發商的貸款曝險引發投資人顧慮。",
+      "source": "money.udn.com",
+      "date": "Fri, 18 De",
+      "url": "https://money.udn.com/money/story/5599/9949500",
+      "tier": "YELLOW",
+      "ruleId": "YT-01",
+      "matched": {
+        "YT-01": {
+          "any": [
+            "出口管制"
+          ]
+        }
+      },
+      "alerted": false
+    },
+    {
+      "title": "京元電子做什麼的？一文看懂半導體測試龍頭3 大業務與未來展望",
+      "summary": "... NVIDIA）AI GPU 的成品 ... 日月光投控與力成把封裝、材料及電子代工納入合併營收，京元電子與欣銓則只有測試。營收規模無法等同比較，分項金額請以各公司財報為準。",
+      "source": "www.pressplay.cc",
+      "date": "Mon, 14 De",
+      "url": "https://www.pressplay.cc/project/2667A183130728C4AE30928EF3CFF4DD/articles/5EF15EDFE365DA129D0972B603739D4E",
+      "tier": "YELLOW",
+      "ruleId": "YT-03",
+      "matched": {
+        "YT-03": {
+          "any": [
+            "財報",
+            "營收"
+          ],
+          "anyB": [
+            "京元電",
+            "日月光"
+          ]
+        }
+      },
+      "alerted": false
+    },
+    {
+      "title": "【12/17 產業即時新聞】電子上游-IC-封測大漲7.55%！先進封裝與AI高階測試需求強勁，族群展現強勢多頭格局-CMoney 研究員 | CMoney投資網誌",
+      "summary": "【12/17 產業即時新聞】電子上游-IC-封測大漲7.55%！先進封裝與AI高階測試需求強勁，族群展現強勢多頭格局\n\n2026-12-17 11:30\n\n504\n\n加入Google偏好\n\n## 🔸電子上游-IC-封測 族群大漲，先進封裝題材全面引爆買盤\n\n今日IC封測族群表現極其強勢，類股漲幅高達7.55%，多檔個股亮燈或逼近漲停。主因在於AI晶片與高效能運算（HPC）持續帶動先進封裝及測試需求暢旺，市場資金高度聚焦相關供應鏈，推動整體族群展現罕見的齊揚氣勢。\n\n## 🔸指標股全面飆漲，探測卡與高階測試廠成領頭羊\n\n從盤面指標來看，旺矽、訊芯-KY、京元電子、精材與穎崴等漲幅全面逼近10%，龍頭日月光投控也有近8%的漲勢。這波行情由探測卡、高階測試及先進封裝廠領軍，顯示市場資金正高度集中在具備技術壁垒的半導體後段供應鏈中。 [...] \n\n# 🔸短線追高需留意量價配合，中長線聚焦產能利用",
+      "source": "cmnews.com.tw",
+      "date": "Thu, 17 De",
+      "url": "https://cmnews.com.tw/article/cmoneyairesearcher-38bf25c0-f9ca-11f1-aaf9-c33b8595a647",
+      "tier": "YELLOW",
+      "ruleId": "YT-02",
+      "matched": {
+        "YT-02": {
+          "any": [
+            "先進封裝"
+          ]
+        }
+      },
+      "alerted": false
+    }
+  ],
+  "redCount": 0,
+  "yellowCount": 3
+}
