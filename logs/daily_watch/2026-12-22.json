@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-22",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "美商務部長參院作證直言「若中攻台我們就麻煩大了」 - 經濟日報",
+      "summary": "美國商務部長盧特尼克17日在聯邦參議院為晶片出口管制議題作證時，數度提及台灣與台積電，甚至直言「如果中國有一天攻打台灣，我們就麻煩大了」，藉此強調晶片製造回流美國",
+      "source": "money.udn.com",
+      "date": "Fri, 18 De",
+      "url": "https://money.udn.com/money/story/5599/9949540?from=udnamp-referralnews_ch1001artbottom",
+      "tier": "YELLOW",
+      "ruleId": "YT-04",
+      "matched": {
+        "YT-04": {
+          "any": [
+            "回流"
+          ]
+        }
+      },
+      "alerted": false
+    }
+  ],
+  "redCount": 0,
+  "yellowCount": 1
+}
