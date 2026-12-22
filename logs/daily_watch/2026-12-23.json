@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "checked": [
+    "semiconductor Taiwan export controls chip news",
+    "台灣 半導體 台積電 出口管制 停電 地震 缺水",
+    "欣銓 京元電 矽格 測試廠 Nvidia 財報"
+  ],
+  "items": [
+    {
+      "title": "【深度研報】台積電賺越多跌越深？AI泡沫論錯殺賣鏟人！輝達風波、2028產能週期一次看懂 #TSMC #TSM",
+      "summary": "# 【深度研報】台積電賺越多跌越深？AI泡沫論錯殺賣鏟人！輝達風波、2028產能週期一次看懂 #TSMC #TSM\n📊 TradingKey Pro｜Smart Picks選股工具\n台積電之外，還有哪些科技股在逆勢上漲？Smart Picks12月持倉限時免費看，現在加入可多享1個月會員權益： \n\n▶️ 本期看點 👀\n台積電賺越多跌越深？從10月初到12月中旬，台積電ADR從485美元一路跌到317美元，跌幅接近35%，但同期營收卻創下歷史新高、11月年增63.5%，隨後又在兩天內反彈逾12%。究竟是AI泡沫論下市場錯殺了這台「賣鏟人」，還是台積電真有被忽略的風險？ [...] 今天Yuki把我們TradingKey研究院分析師的一份台積電深度研報完整拆解：為什麼說市場把台積電跟輝達的風險綁在一起賣？面對輝達內控與出口調查、雲端大廠資本支出與融資疑慮，台積電的護城河到底有多厚？我們也用三種",
+      "source": "www.youtube.com",
+      "date": "Fri, 18 De",
+      "url": "https://www.youtube.com/watch?v=c7oJBwfCljo",
+      "tier": "YELLOW",
+      "ruleId": "YT-03",
+      "matched": {
+        "YT-03": {
+          "any": [
+            "營收",
+            "資本支出"
+          ],
+          "anyB": [
+            "TSMC",
+            "台積電",
+            "輝達"
+          ]
+        }
+      },
+      "alerted": false
+    }
+  ],
+  "redCount": 0,
+  "yellowCount": 1
+}
