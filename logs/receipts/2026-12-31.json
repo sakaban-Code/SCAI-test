@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-31",
+  "mode": "live",
+  "status": "success",
+  "scanned": 15,
+  "red": 1,
+  "yellow": 8,
+  "startedAt": "2026-12-31T04:00:05+08:00",
+  "finishedAt": "2026-12-31T04:00:08+08:00"
+}
